@@ -1,0 +1,1 @@
+ cout << e << g << y << p << t << endl;
