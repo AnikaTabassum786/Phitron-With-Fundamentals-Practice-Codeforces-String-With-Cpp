@@ -7,24 +7,21 @@ int main()
     int n;
     cin >> n;
 
-    string s;
-    cin >> s;
+    char ch;
     int freq[26] = {0};
 
-    // cout << s;
-
-    for (int i = 0; i < s.size(); i++)
+    for (int i = 0; i <n; i++)
     {
-        char ch = s[i];
-        freq[ch - 'a']++;
+        cin >> ch ;
+        freq[ch - 'a']++; //'d'-'a'=3
     }
 
     for (int i = 0; i < 26; i++)
     {
         for (int j = 0; j < freq[i]; j++)
         {
-           char ch = i+'a';
-           cout << ch;
+           char character = i+'a';
+           cout << character;
         }
     }
 
