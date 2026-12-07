@@ -1,5 +1,4 @@
-if(s==str){
-        cout << "YES";
-    }else{
-        cout << "NO";
-    }
+if (ch >= 'a' && ch <= 'z')
+        // {
+        //     ch = ch - 32;
+        // }
