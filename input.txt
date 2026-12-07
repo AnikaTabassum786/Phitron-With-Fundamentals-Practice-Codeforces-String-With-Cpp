@@ -1,2 +1,2 @@
-happy,NewYear,enjoy
+localization
 
