@@ -20,8 +20,7 @@ int main()
 
     for (int i = 0; i < 26; i++)
     {
-        if (i > 0)
-        {
+
             char ch = 'a' + i; // 'a'+ 0 = a, 'a'+2=c
 
             if(ch =='e'){
@@ -42,7 +41,7 @@ int main()
             if(ch =='t'){
                 t = freq[i];
             }
-        }
+        
     }
 
     // cout << e << g << y<< p << t << endl;
